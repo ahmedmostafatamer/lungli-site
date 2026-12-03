@@ -827,7 +827,7 @@
   </url>
   <url>
     <loc>https://lungli.com/learn/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lungli.com/learn/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://lungli.com/ar/learn/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://lungli.com/de/learn/"/>
@@ -842,7 +842,7 @@
   </url>
   <url>
     <loc>https://lungli.com/ar/learn/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lungli.com/learn/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://lungli.com/ar/learn/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://lungli.com/de/learn/"/>
@@ -857,7 +857,7 @@
   </url>
   <url>
     <loc>https://lungli.com/de/learn/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lungli.com/learn/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://lungli.com/ar/learn/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://lungli.com/de/learn/"/>
@@ -872,7 +872,7 @@
   </url>
   <url>
     <loc>https://lungli.com/es/learn/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lungli.com/learn/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://lungli.com/ar/learn/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://lungli.com/de/learn/"/>
@@ -887,7 +887,7 @@
   </url>
   <url>
     <loc>https://lungli.com/fr/learn/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lungli.com/learn/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://lungli.com/ar/learn/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://lungli.com/de/learn/"/>
@@ -902,7 +902,7 @@
   </url>
   <url>
     <loc>https://lungli.com/id/learn/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lungli.com/learn/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://lungli.com/ar/learn/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://lungli.com/de/learn/"/>
@@ -917,7 +917,7 @@
   </url>
   <url>
     <loc>https://lungli.com/pt/learn/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lungli.com/learn/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://lungli.com/ar/learn/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://lungli.com/de/learn/"/>
@@ -932,7 +932,7 @@
   </url>
   <url>
     <loc>https://lungli.com/ru/learn/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lungli.com/learn/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://lungli.com/ar/learn/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://lungli.com/de/learn/"/>
@@ -947,7 +947,7 @@
   </url>
   <url>
     <loc>https://lungli.com/tr/learn/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lungli.com/learn/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://lungli.com/ar/learn/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://lungli.com/de/learn/"/>
@@ -962,7 +962,7 @@
   </url>
   <url>
     <loc>https://lungli.com/uk/learn/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lungli.com/learn/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://lungli.com/ar/learn/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://lungli.com/de/learn/"/>
@@ -977,7 +977,7 @@
   </url>
   <url>
     <loc>https://lungli.com/zh/learn/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lungli.com/learn/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://lungli.com/ar/learn/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://lungli.com/de/learn/"/>
@@ -3077,5 +3077,21 @@
     <lastmod>2026-11-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lungli.com/learn/indonesian-english-language-exchange/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://lungli.com/id/learn/indonesian-english-language-exchange/"/>
+  </url>
+  <url>
+    <loc>https://lungli.com/learn/common-english-mistakes/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lungli.com/learn/false-friends/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lungli.com/learn/natives-say-it-differently/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lungli.com/learn/literal-words-german-chinese/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
 </urlset>
