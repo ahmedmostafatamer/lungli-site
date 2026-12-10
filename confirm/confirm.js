@@ -3,8 +3,11 @@
   var query = new URLSearchParams(location.search);
   var hash = new URLSearchParams(location.hash.replace(/^#/, ''));
   var failed = query.get('error') || hash.get('error') || query.get('error_code') || hash.get('error_code');
-  // What Supabase appended goes to the app untouched; this page reads none of it.
-  var target = 'lungli://auth-callback' + location.search + location.hash;
+  // What Supabase appended in the query goes to the app untouched; this page
+  // reads none of it. Never the part after '#' (092): a sign-in link carries
+  // a one-time code in the query, and tokens after '#' can only be someone
+  // else's, sent to sign this person into their account.
+  var target = 'lungli://auth-callback' + location.search;
   // The one-time code does not stay in the address bar or the history.
   try { history.replaceState(null, '', location.pathname); } catch (e) {}
 
