@@ -239,6 +239,8 @@ footer .fine { border-top: 1px solid rgba(255, 255, 255, 0.12); margin: 30px 0 0
 .guides { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 22px; }
 .guide { display: flex; flex-direction: column; gap: 8px; background: var(--violet-soft); border-radius: 24px; padding: 20px 22px; color: var(--text); text-decoration: none; min-height: 132px; }
 .guide .tag { color: var(--accent); }
+.guide-links { list-style: none; padding: 0; margin: 0 0 22px; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px 24px; }
+.guide-links a { color: var(--text); font-weight: 500; }
 .guide h3 { margin: 0; font-family: "Outfit", sans-serif; font-weight: 500; font-size: 18px; letter-spacing: 0; line-height: 1.3; }
 .guide:hover h3 { text-decoration: underline; }
 
