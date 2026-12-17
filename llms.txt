@@ -15,6 +15,7 @@ Lungli pairs you with people who speak the language you are learning — and are
 - [Lungli web app](https://app.lungli.com/): sign up and find a language exchange partner
 - [Home page](https://lungli.com/): how Lungli works, features and questions
 - [All guides](https://lungli.com/learn/): language exchange guides
+- [Language exchange app](https://lungli.com/language-exchange-app/): what the Lungli app does, and what it does not have
 
 ## Guides
 
